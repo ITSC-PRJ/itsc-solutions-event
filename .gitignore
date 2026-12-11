@@ -1,0 +1,22 @@
+# Cấu hình local và secret
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# File hệ điều hành
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# File tạm của trình soạn thảo
+*.swp
+*.swo
+*~
+
+# Tài liệu vận hành nội bộ; không phát hành cùng template
+/ITSC_Master_Sheet.md
+
+# Bổ sung dependency/cache/build output sau khi chốt stack.
+# Không commit secret kể cả khi chưa có pattern tương ứng ở đây.
